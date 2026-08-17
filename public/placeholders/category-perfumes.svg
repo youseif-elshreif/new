@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Perfumes">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F3EEE7"/>
+      <stop offset="100%" stop-color="#E0D4C2"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <rect x="252" y="150" width="96" height="52" rx="12" fill="#171717"/>
+  <rect x="272" y="202" width="56" height="48" rx="8" fill="#B8865B"/>
+  <rect x="205" y="250" width="190" height="250" rx="30" fill="#FFFFFF" opacity="0.92" stroke="#B8865B" stroke-width="2"/>
+  <text x="300" y="540" text-anchor="middle" font-family="sans-serif" font-size="34" fill="#6B6963">Perfumes</text>
+</svg>

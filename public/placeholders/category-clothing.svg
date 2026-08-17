@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Clothing">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5F2ED"/>
+      <stop offset="100%" stop-color="#E7E0D4"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <path d="M300 170c-13 0-22 10-24 22l-33 14-41-17c-10-4-22-1-25 10l-57 59c-6 6-3 15 3 19l79 42v119c0 15 12 27 27 27h142c15 0 27-12 27-27v-119l79-42c6-4 9-13 3-19l-57-59c-3-11-15-14-25-10l-41 17-33-14c-2-12-11-22-24-22z" fill="#171717"/>
+  <text x="300" y="540" text-anchor="middle" font-family="sans-serif" font-size="34" fill="#6B6963">Clothing</text>
+</svg>
